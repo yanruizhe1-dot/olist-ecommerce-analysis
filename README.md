@@ -39,9 +39,6 @@
 ├── images/                 # 看板截图
 ├── reports/
 │   └── report.md           # 一页纸报告
-├── 面试/
-│   ├── 讲稿.md             # 10 分钟项目口述
-│   └── 简历素材.md          # 项目 bullet + 技能栏
 └── README.md
 ```
 
