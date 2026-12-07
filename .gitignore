@@ -1,0 +1,8 @@
+data/raw/
+__pycache__/
+*.pyc
+*.bak
+~$*.xlsx
+excel/analysis_backup_before_fix.xlsx
+数据分析实习_广州_3.5天计划.md
+优惠券运营实习_3.5天面试冲刺与AI交接.md
